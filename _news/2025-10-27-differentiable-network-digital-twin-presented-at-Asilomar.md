@@ -17,6 +17,7 @@ tags:
 
 Presented at the **Asilomar Conference on Signals, Systems, and Computers**, Pacific Grove, CA, October 2025.
 
+- IEEEXplore <https://ieeexplore.ieee.org/document/11443889>
 - Preprint <https://arxiv.org/abs/2512.10874>
 - Source code <https://github.com/JoieMing/luby-ndt/>
 
