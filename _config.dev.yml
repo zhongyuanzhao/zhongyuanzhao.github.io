@@ -2,6 +2,9 @@
 
 url: http://localhost:4000
 
+# Preview without fetching repository metadata from the GitHub API.
+github: [metadata]
+
 analytics:
   provider: false
 

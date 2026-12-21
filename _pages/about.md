@@ -9,16 +9,15 @@ redirect_from:
 ---
 {% include base_path %}
 
-I am interested in neural-algorithmic solutions for complex systems characterized by the interplay of interconnection topology (Graphs), dependency structures (Queues/DAGs), and engineered rules (Protocols/Constraints).
-My research aims to create scalable and resilient architectures and/or resource allocation for networked systems, ranging from self-organizing wireless networks, 6G, and edge computing to emerging applications in transportation, logistics, and agentic planning & coordination.
-I am more passionate about making the skills and methodologies behind wireless systems transferable across the broader EECS landscape, so that my students can move between fields and industries at any stage of their careers almost as freely as they trade stocks in their portfolios. That is why I work on graphs, learning, optimization, and neuro-symbolic methods; improving the “dumb pipes” themselves is a secondary outcome of my work.
+A larger team does not automatically accomplish more, and neither does a larger network. My research addresses the scientific challenge of coordinating interdependent components that compete for shared resources so that a system’s capabilities scale with its size, diversity, and complexity. By developing abstractions, algorithms, theoretical foundations, and machine learning methods for networked systems, I advance resource-allocation and orchestration mechanisms for efficient, resilient wireless networks and edge–cloud computing, and increasingly for urban transportation and multi-agent AI.
 
-
-Explore my research [highlights](#highlight) and [publications](/publications/) for details, and connect via GitHub, email, or LinkedIn.
+My current work spans combinatorial optimization, queueing networks, and decentralized architectures. Some of these interests grew out of my research in wireless systems, where I have extensive experience with RF front ends, physical-layer signal processing, and experimental testbeds. Wireless systems remain an active area of my research.
 
 [Curriculum vitae]({{site.baseurl}}/files/zhongyuanzhao-cv.pdf) 
 
-*Rice undergraduate and master’s students interested in gaining research experience through unpaid volunteer opportunities are welcome to contact me.*
+As a mentor, I help students develop transferable research skills and system-level thinking that let them move more freely across fields and industries throughout their careers.
+
+*Rice undergraduate and master’s students interested in unpaid volunteer research opportunities are welcome to contact me.*
 
 -----
 

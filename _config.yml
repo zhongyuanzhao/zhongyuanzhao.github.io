@@ -134,6 +134,9 @@ exclude:
   - .bundle
   - .jekyll-assets-cache
   - .sass-cache
+  - AGENTS.md
+  - compose.yaml
+  - Dockerfile
   - CHANGELOG
   - Capfile
   - Gemfile
