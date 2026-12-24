@@ -8,6 +8,7 @@ tags:
   - AI inference
   - AI hardware
   - AI ecosystems
+  - Opinion
 ---
 
-[Read the post (PDF)]({{ '/files/blog-post-inference-machine.pdf' | relative_url }})
+[My Two Cents on the AI Industry. (PDF)]({{ '/files/blog-post-inference-machine.pdf' | relative_url }})
